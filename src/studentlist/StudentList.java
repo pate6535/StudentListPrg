@@ -16,7 +16,7 @@ public class StudentList {
     public static void main(String[] args) {
         // TODO code application logic here
         // Define and print 3 student information name, sid using array
-        Student[] list = new Student[2]; // array of the objects // peter 1
+        Student[] list = new Student[3]; // array of the objects // peter 1
         Student s1= new Student(); // s1 as object
         s1.setName("Peter");
         s1.setSid(1); 
@@ -25,13 +25,13 @@ public class StudentList {
         s2.setName("John");
         s2.setSid(2); 
         
-        //Student s3= new Student(); // s3 as object
-       // s3.setName("Pual");
-        //s3.setSid(3); 
+        Student s3= new Student(); // s3 as object
+        s3.setName("Pual");
+        s3.setSid(3); 
         
         list[0]=s1;
         list[1]=s2;
-        //list[2]=s3; //Store objects in array
+        list[2]=s3; //Store objects in array
         
         for(int i=0;i<list.length;i++){
             System.out.println(list[i].getName() + " " + list[i].getSid());
